@@ -1,7 +1,7 @@
 td {
-  padding-top: 10px;    /* 上側の余白 */
-  padding-bottom: 10px; /* 下側の余白 */
-  padding-right: 20px;  /* 文字が重ならないよう右側も少し開ける */
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 20px;
 }
 
 th {
